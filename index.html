@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FILMBOX</title>
+  <style>
+    body {
+      background-color: #0d0d0d;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container { max-width: 900px; margin: auto; padding: 16px; }
+    .video-container {
+      background: #000; border-radius: 16px; overflow: hidden;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+    }
+    iframe { width: 100%; height: 200px; border: none; }
+    .info-box {
+      background: #111; border-radius: 16px; padding: 16px; margin-top: 16px;
+      display: flex; gap: 16px; align-items: flex-start;
+    }
+    .poster { width: 100px; border-radius: 10px; box-shadow: 0 0 10px rgba(255,255,255,0.1); flex-shrink: 0; }
+    .details { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; }
+    .details h2 { 
+      margin: 0 0 8px 0; 
+      font-size: 1.2rem; 
+      line-height: 1.3em;
+      text-transform: uppercase;
+      white-space: normal;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    .icons { display: flex; gap: 16px; margin-top: 4px; color: #ccc; font-size: 0.9rem; flex-wrap: wrap; }
+    .icon-item { display: flex; align-items: center; gap: 6px; }
+    .icon-item svg { width: 18px; height: 18px; fill: #e50914; }
+    .synopsis {
+      background: #111; border-radius: 16px; padding: 16px;
+      margin-top: 16px; line-height: 1.5; font-size: 0.95rem; color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="video-container">
+      <iframe src="https://lzplayerfree.blogspot.com/?url=U2FsdGVkX1%2Bu1W1Pq%2BYV8jre8O9ycwn0SQepVe%2BJlX%2B59Q7I0MLGK7oM7XFC739HNt8%2FirtozMOpFABFAh4ntSdBr1t1BQHSPmRcpwb0UzsTUW6G%2Bg%2BwrV1t%2FYdnJx88" allowfullscreen></iframe>
+    </div>
+    <div class="info-box">
+      <img src="https://image.tmdb.org/t/p/original/hTj8x0ElKldJyAjTYvaqxkQNxxN.jpg" alt="Poster" class="poster">
+      <div class="details">
+        <h2>FRANKENSTEIN</h2>
+        <div class="icons">
+          <div class="icon-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 16H5V10h14v10ZM5 8V6h14v2H5Z"/></svg>
+            <span>2025</span>
+          </div>
+          <div class="icon-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm0 2a10 10 0 1 1 0-20 10 10 0 0 1 0 20Zm.5-10V7h-1.5v6h5v-1.5Z"/></svg>
+            <span>2h 29 min</span>
+          </div>
+          <div class="icon-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12 17.27 6.18 3.73-1.64-7.03L21 9.24l-7.19-.61L12 2 10.19 8.63 3 9.24l4.46 4.73L5.82 21Z"/></svg>
+            <span>7.9</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="synopsis">Un científico brillante y obsesivo, Victor Frankenstein, en su ambición por desafiar a la muerte, da vida a una criatura ensamblada con partes de cadáveres. Pese a tratarse de una proeza científica, Frankenstein considera que la criatura carece de inteligencia y la rechaza. Dolida, esta se rebela contra su creador.</div>
+  </div>
+</body>
+</html>
